@@ -35,7 +35,6 @@ EFI/
     ├── Drivers/       # OpenCanopy / OpenRuntime / ResetNvramEntry
     ├── Kexts/         # 31 个 kext
     ├── Resources/     # OpenCanopy 主题资源
-    ├── Tools/
     └── config.plist
 ```
 
